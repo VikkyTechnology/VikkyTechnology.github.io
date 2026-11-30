@@ -22,4 +22,4 @@ Edit `index.html` for page content and `styles.css` for presentation. Commit cha
 
 ## Content and privacy
 
-The portfolio links to the public JáJà Delivery website. The JáJà source code is private and is not included in this repository. Do not add API keys, environment files, credentials, private source code or customer data.
+The portfolio links to the public JáJà Delivery website and describes LSS – Unique Aura as a client project. Neither project’s private application source code is included in this repository. Do not add API keys, environment files, credentials, client contact or payment details, private source code, screenshots containing customer data, or other confidential information.

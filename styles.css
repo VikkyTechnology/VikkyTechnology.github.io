@@ -53,6 +53,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .about-copy p, .project-main > p:not(.project-index), .contact-content > p { margin: 0 0 17px; color: var(--body); font-size: 16px; }
 .project { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(250px, 0.7fr); gap: 70px; padding: 34px; border: 1px solid var(--line); }
 .project-index { margin-bottom: 20px; }
+.project + .project { margin-top: 18px; }
 .project-main h3 { margin: 0 0 12px; font-size: 36px; font-weight: 560; letter-spacing: -0.05em; line-height: 1.2; }
 .project-summary { max-width: 570px; color: var(--ink) !important; font-size: 19px !important; line-height: 1.55; }
 .text-link { display: inline-block; margin-top: 12px; padding-bottom: 3px; border-bottom: 1px solid var(--ink); font-size: 14px; font-weight: 600; text-decoration: none; }
@@ -104,7 +105,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   .section { padding-block: 56px; }
   .skills-grid { grid-template-columns: 1fr; gap: 20px; }
   .project { padding: 20px; }
-  .project-main h3 { font-size: 31px; }
+  .project + .project { margin-top: 18px; }
+.project-main h3 { font-size: 31px; }
   .footer-inner { min-height: 68px; }
 }
 
